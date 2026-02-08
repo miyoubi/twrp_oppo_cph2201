@@ -18,12 +18,10 @@ $(call inherit-product, device/oplus/twrp_oppo_cph2201/device.mk)
 PRODUCT_DEVICE := cph2201
 PRODUCT_NAME := twrp_cph2201
 PRODUCT_BRAND := oppo
-PRODUCT_MODEL := oppo reno 5 pro
+PRODUCT_MODEL := cph2201
 PRODUCT_MANUFACTURER := oppo
 
-PRODUCT_GMS_CLIENTID_BASE := android-oplus
-
 PRODUCT_BUILD_PROP_OVERRIDES += \
-    PRIVATE_BUILD_DESC="sys_mssi_64_cn_armv82-user 15 AP3A.240617.008 1744334138900 release-keys"
+    PRODUCT_DEVICE=OP4EA3 \
+    PRODUCT_NAME=CPH2201
 
-BUILD_FINGERPRINT := oplus/ossi/ossi:12/SP1A.210812.016/1731492965750:user/release-keys
