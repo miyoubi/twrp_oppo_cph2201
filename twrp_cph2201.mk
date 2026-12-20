@@ -14,11 +14,10 @@ $(call inherit-product, vendor/twrp/config/common.mk)
 # Device-specific configuration.
 $(call inherit-product, $(LOCAL_PATH)/device.mk)
 
-# PDSM00 is kept as the product device so that existing Reno5 Pro
-# flashable zips and recoveries keep their expected ro.product.device.
-# The OTA assert list in BoardConfig.mk also accepts CPH2201/OP4EA3.
-PRODUCT_DEVICE := PDSM00
-PRODUCT_NAME := twrp_mt6889
+# CPH2201 is the product device for the OPPO Reno5 Pro family.
+# OP4EA3 remains in the OTA assert list for the same hardware family.
+PRODUCT_DEVICE := CPH2201
+PRODUCT_NAME := twrp_cph2201
 PRODUCT_BRAND := OPPO
-PRODUCT_MODEL := OPPO MT6889
+PRODUCT_MODEL := CPH2201
 PRODUCT_MANUFACTURER := OPPO

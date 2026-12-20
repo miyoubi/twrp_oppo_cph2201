@@ -6,6 +6,6 @@
 
 LOCAL_PATH := $(call my-dir)
 
-ifneq ($(filter $(TARGET_DEVICE),PDSM00 CPH2201 OP4EA3 mt6889),)
+ifneq ($(filter $(TARGET_DEVICE),CPH2201 OP4EA3 mt6889),)
 include $(call all-subdir-makefiles,$(LOCAL_PATH))
 endif

@@ -5,9 +5,9 @@
 #
 
 PRODUCT_MAKEFILES := \
-    $(LOCAL_DIR)/twrp_mt6889.mk
+    $(LOCAL_DIR)/twrp_cph2201.mk
 
 COMMON_LUNCH_CHOICES := \
-    twrp_mt6889-eng \
-    twrp_mt6889-userdebug \
-    twrp_mt6889-user
+    twrp_cph2201-eng \
+    twrp_cph2201-userdebug \
+    twrp_cph2201-user

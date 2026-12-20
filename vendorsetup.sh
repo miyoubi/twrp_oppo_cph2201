@@ -4,5 +4,5 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
-add_lunch_combo twrp_mt6889-eng
-add_lunch_combo twrp_mt6889-userdebug
+add_lunch_combo twrp_cph2201-eng
+add_lunch_combo twrp_cph2201-userdebug
