@@ -75,10 +75,27 @@ TARGET_USERIMAGES_USE_EXT4 := true
 TARGET_USERIMAGES_USE_F2FS := true
 
 # Dynamic partitions
+# Values read from the stock super partition's liblp metadata:
+# super is 10 GiB and the "main" group is 10735321088 bytes (10 GiB - 2 MiB).
 BOARD_SUPER_PARTITION_SIZE := 10737418240
 BOARD_SUPER_PARTITION_GROUPS := main
-BOARD_MAIN_PARTITION_LIST := system product vendor odm
-BOARD_MAIN_SIZE := 10737418240
+BOARD_MAIN_PARTITION_LIST := \
+    system \
+    vendor \
+    product \
+    odm \
+    system_ext \
+    my_product \
+    my_engineering \
+    my_stock \
+    my_heytap \
+    my_company \
+    my_carrier \
+    my_region \
+    my_preload \
+    my_manifest \
+    my_bigball
+BOARD_MAIN_SIZE := 10735321088
 BOARD_USES_METADATA_PARTITION := true
 
 BOARD_ROOT_EXTRA_FOLDERS += \
