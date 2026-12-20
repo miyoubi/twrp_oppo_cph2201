@@ -32,7 +32,7 @@ TARGET_USES_UEFI := true
 TARGET_BOARD_PLATFORM := mt6889
 
 # Assert
-TARGET_OTA_ASSERT_DEVICE := CPH2201,OP4EA3,ossi,mt6889
+TARGET_OTA_ASSERT_DEVICE := cph2201,CPH2201,OP4EA3,ossi,mt6889
 
 # Kernel
 BOARD_KERNEL_CMDLINE := bootopt=64S3,32N2,64N2 buildvariant=user androidboot.selinux=permissive
