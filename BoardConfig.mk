@@ -155,6 +155,17 @@ TW_INCLUDE_LIBRESETPROP := true
 TW_EXCLUDE_TWRPAPP := true
 TW_EXCLUDE_DEFAULT_USB_INIT := true
 TW_SCREEN_BLANK_ON_BOOT := true
+
+# The reference tree's notch compensation (TW_Y_OFFSET=115, TW_H_OFFSET=-115)
+# only behaved correctly on its BOE panel; the Samsung panel was cut. Default
+# to the full-screen Samsung-safe layout and keep the BOE values available as
+# an opt-in build variant.
+TW_PANEL_VARIANT ?= samsung
+ifeq ($(TW_PANEL_VARIANT),boe)
+TW_Y_OFFSET := 115
+TW_H_OFFSET := -115
+endif
+
 TW_BRIGHTNESS_PATH := "/sys/class/leds/lcd-backlight/brightness"
 TW_MAX_BRIGHTNESS := 2047
 TW_DEFAULT_BRIGHTNESS := 1200
