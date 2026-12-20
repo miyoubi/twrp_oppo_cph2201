@@ -14,9 +14,9 @@ $(call inherit-product, vendor/twrp/config/common.mk)
 # Device-specific configuration.
 $(call inherit-product, $(LOCAL_PATH)/device.mk)
 
-# cph2201 is the product device for the OPPO Reno5 Pro family.
+# CPH2201 is the product device for the OPPO Reno5 Pro family.
 # OP4EA3 remains in the OTA assert list for the same hardware family.
-PRODUCT_DEVICE := cph2201
+PRODUCT_DEVICE := CPH2201
 PRODUCT_NAME := twrp_cph2201
 PRODUCT_BRAND := OPPO
 PRODUCT_MODEL := CPH2201

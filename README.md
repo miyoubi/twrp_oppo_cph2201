@@ -3,7 +3,7 @@
 TWRP 12.1 device tree for the OPPO CPH2201 / Reno5 Pro family
 (MediaTek Dimensity 1000+).
 
-`cph2201` is the product device. `CPH2201`, `OP4EA3`, `ossi` and `mt6889`
+`CPH2201` is the product device. `OP4EA3`, `ossi` and `mt6889`
 remain in the OTA assert list for compatible variants.
 
 ## Building
