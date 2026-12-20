@@ -3,3 +3,4 @@ ro.secure=0
 ro.debuggable=1
 ro.virtual_ab.enabled=false
 ro.vendor.mediatek.platform=MT6889
+ro.separate.soft=20601
