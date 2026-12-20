@@ -1,10 +1,37 @@
 # TWRP extra partition flags.
 #
-# mount point    fstype    device                         device2    flags
+# mount point       fstype    device                              device2          flags
 
-/boot            emmc      /dev/block/by-name/boot                   flags=display="Boot";backup=1;flashimg=1
-/recovery        emmc      /dev/block/by-name/recovery               flags=display="Recovery";backup=1;flashimg=1
-/dtbo            emmc      /dev/block/by-name/dtbo                   flags=display="DTBO";backup=1;flashimg=1
-/vbmeta          emmc      /dev/block/by-name/vbmeta                 flags=display="VBMeta";backup=1;flashimg=1
-/vbmeta_system   emmc      /dev/block/by-name/vbmeta_system          flags=display="VBMeta System";backup=1;flashimg=1
-/vbmeta_vendor   emmc      /dev/block/by-name/vbmeta_vendor          flags=display="VBMeta Vendor";backup=1;flashimg=1
+/boot               emmc      /dev/block/by-name/boot                              flags=display="Boot";backup=1;flashimg=1
+/recovery           emmc      /dev/block/by-name/recovery                          flags=display="Recovery";backup=1;flashimg=1
+/dtbo               emmc      /dev/block/by-name/dtbo                              flags=display="DTBO";backup=1;flashimg=1
+/vbmeta             emmc      /dev/block/by-name/vbmeta                            flags=display="VBMeta";backup=1;flashimg=1
+/vbmeta_system      emmc      /dev/block/by-name/vbmeta_system                     flags=display="VBMeta System";backup=1;flashimg=1
+/vbmeta_vendor      emmc      /dev/block/by-name/vbmeta_vendor                     flags=display="VBMeta Vendor";backup=1;flashimg=1
+/misc               emmc      /dev/block/by-name/misc                              flags=display="Misc";backup=1;flashimg=1
+/para               emmc      /dev/block/by-name/para                              flags=display="Para";backup=1;flashimg=1
+/logo               emmc      /dev/block/by-name/logo                              flags=display="Logo";backup=1;flashimg=1
+/nvram              emmc      /dev/block/by-name/nvram                             flags=display="NVRAM";backup=1;flashimg=1
+/proinfo            emmc      /dev/block/by-name/proinfo                           flags=display="ProInfo";backup=1;flashimg=1
+/persistent         emmc      /dev/block/by-name/frp                               flags=display="Persistent";backup=1;flashimg=1
+/bootloader         emmc      /dev/block/by-name/lk                               flags=display="Bootloader";backup=1;flashimg=1
+/bootloader2        emmc      /dev/block/by-name/lk2                               flags=display="Bootloader2";backup=1;flashimg=1
+/md1img             emmc      /dev/block/by-name/md1img                            flags=display="MD1IMG";backup=1;flashimg=1
+/md1dsp             emmc      /dev/block/by-name/md1dsp                            flags=display="MD1DSP";backup=1;flashimg=1
+/md3img             emmc      /dev/block/by-name/md3img                            flags=display="MD3IMG";backup=1;flashimg=1
+/gz1                emmc      /dev/block/by-name/gz1                               flags=display="GZ1";backup=1;flashimg=1
+/gz2                emmc      /dev/block/by-name/gz2                               flags=display="GZ2";backup=1;flashimg=1
+/tee1               emmc      /dev/block/by-name/tee1                              flags=display="TEE1";backup=1;flashimg=1
+/tee2               emmc      /dev/block/by-name/tee2                              flags=display="TEE2";backup=1;flashimg=1
+/spmfw              emmc      /dev/block/by-name/spmfw                             flags=display="SPMFW";backup=1;flashimg=1
+/audio_dsp          emmc      /dev/block/by-name/audio_dsp                         flags=display="Audio DSP";backup=1;flashimg=1
+/cam_vpu1           emmc      /dev/block/by-name/cam_vpu1                          flags=display="CAM VPU1";backup=1;flashimg=1
+/cam_vpu2           emmc      /dev/block/by-name/cam_vpu2                          flags=display="CAM VPU2";backup=1;flashimg=1
+/cam_vpu3           emmc      /dev/block/by-name/cam_vpu3                          flags=display="CAM VPU3";backup=1;flashimg=1
+/pi_img             emmc      /dev/block/by-name/pi_img                            flags=display="PI IMG";backup=1;flashimg=1
+/boot_para          emmc      /dev/block/by-name/boot_para                         flags=display="Boot Para";backup=1;flashimg=1
+/odmdtbo            emmc      /dev/block/by-name/odmdtbo                           flags=display="ODM DTBO";backup=1;flashimg=1
+/otp                emmc      /dev/block/by-name/otp                               flags=display="OTP";backup=1;flashimg=1
+/expdb              emmc      /dev/block/by-name/expdb                             flags=display="ExpDB";backup=1;flashimg=1
+/seccfg             emmc      /dev/block/by-name/seccfg                            flags=display="SecCFG";backup=1;flashimg=1
+/usbstorage         auto      /dev/block/sdd1                      /dev/block/sdd   flags=display="USB Storage";storage;wipeingui;removable;fsflags="utf8"
