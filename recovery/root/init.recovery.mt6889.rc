@@ -1,5 +1,8 @@
 # OPPO MT6889 recovery init extensions.
 
+import /tee.rc
+import /trustonic.rc
+
 on init
     export LD_LIBRARY_PATH /system/lib64:/vendor/lib64:/vendor/lib64/hw
     setprop sys.usb.configfs 1
@@ -7,6 +10,17 @@ on init
 
 on fs
     install_keyring
+    # Trustonic reads its key material from the real persist partition.
+    # Mounting it here also covers builds where recovery.fstab is not used
+    # for first-stage mounting.
+    mount ext4 /dev/block/by-name/persist /mnt/vendor/persist nosuid,nodev,noatime,barrier=1
+
+on post-fs
+    start mobicore
+
+on property:init.svc.mobicore=running && property:hwservicemanager.ready=true
+    start vendor.gatekeeper-1-0
+    start vendor.keymaster-4-1-trustonic
 
 on property:sys.usb.config=fastboot
     start servicemanager
